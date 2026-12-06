@@ -1,0 +1,28 @@
+# A VIBE Research on the Place of Bulova Accutron Watches in 2026
+
+> Bulova Accutron for Newcomers, English edition. Horological research on Bulova Accutron (1952–2026), compared with 148 watch manufactures and independents and 380 deep caliber dossiers. Claims carry evidence tags, analysis is kept apart from sources, and gaps are marked.
+
+> AI-assisted research, offered as a starting point: a place to pick up keywords for further research, to be read on in the cited pages directly. Independent work, not affiliated with any brand. Corrections are welcome: https://github.com/accutronfan/vibe-watch-research-2026/issues
+> Website (GitHub Pages): https://accutronfan.github.io/vibe-watch-research-2026/
+
+## Dual-Format Distribution
+- **AI-Readable Markdown (`/md/`):** UTF-8 Markdown with inline source links and evidence tags (`[SRC]` verified source, `[ANL]` physical/technical analysis, `[PHY]` textbook physics, `COM` community reference, `no reliable data found` for gaps).
+- **Human Web Edition (`index.html`, `chapters/*.html`):** Static GitHub Pages HTML rendered from the same Markdown source of truth, with synchronized English SVG technical diagrams (`/diagrams/`).
+
+## Terminology Standard
+- [Horological Glossary VI -> EN](md/GLOSSARY_EN.md)
+
+## Published English Markdown Chapters (Synchronized & Parity-Audited)
+- [Preface, Six Value Axes & Chronological Movement Evolution Timeline (1510–2026)](md/00_opening_value_timeline.md)
+- [Section 7K.26 — Seconds-Hand Smoothness: 1 Step/s, 4 bps VH31, 16 bps 262 kHz, Seiko 5S21A/5S42A Viscous-Damped Sweep, Accutron 360 Hz, and Spring Drive](md/7K_26_seconds_hand_smoothness.md)
+- [Section 7K.27 — Mod Movements, Workhorse Calibers, and Historic Ébauche Houses (FHF, A. Schild, Venus, Seiko NH35/7S26, Miyota 8215/9015, Sea-Gull ST19/ST2130)](md/7K_27_mod_movements_and_ebauche_houses.md)
+- [Section 7K.28 — Swatch & MoonSwatch (2022), Vacheron Constantin & Holy Trinity Ownership Reality, and Accutron DNA (2020) Steel Case vs. Forged Carbon Dial](md/7K_28_swatch_moonswatch_ownership_and_dna_case.md)
+- [Section 7K.29 — Beginner Horology Glossary (16 Terms), Technical Banter 🐧 (Wins · Intentional Trade-Offs · Real Losses), and Vintage Accutron Origin & Counterfeit Audit](md/7K_29_beginner_glossary_penguin_banter_and_counterfeit_audit.md)
+- [Section 7K.30 — Chinese vs. Swiss Watchmaking in Horological Media & Flagship / Rule-Breaking / Rare-Prototype Map of 32 Major Brands](md/7K_30_chinese_vs_swiss_and_brand_icons_map.md)
+
+English text covers 6 of the 27 chapters (the preface and sections 7K.26–7K.30). The other 21 chapters exist in Vietnamese only and are not published here.
+
+
+## English Technical Diagrams (SVG)
+- [Four Movement Architectures — Block Diagram](diagrams/10_block_diagrams_four_architectures.svg)
+- [Seconds-Hand Beat Rates in 1.0 Second](diagrams/11_seconds_hand_beat_rates.svg)

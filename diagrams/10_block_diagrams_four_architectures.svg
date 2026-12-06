@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 690" width="1040" height="690" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+  <marker id="a10G" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#555"/></marker>
+  <marker id="a10R" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#8b1a1a"/></marker>
+  <marker id="a10RL" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9,1 L0,5 L9,9 z" fill="#8b1a1a"/></marker>
+  <marker id="a10B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#1d5b8c"/></marker>
+  <marker id="a10BL" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9,1 L0,5 L9,9 z" fill="#1d5b8c"/></marker>
+  <marker id="a10O" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#9a6b12"/></marker>
+  <marker id="a10OL" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9,1 L0,5 L9,9 z" fill="#9a6b12"/></marker>
+  <marker id="a10Gr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#1b6a48"/></marker>
+  <marker id="a10GrL" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M9,1 L0,5 L9,9 z" fill="#1b6a48"/></marker>
+</defs>
+<rect width="1040" height="690" fill="#faf8f5"/>
+<text x="34" y="42" font-size="24" font-weight="700" fill="#7a1010">FOUR MOVEMENT ARCHITECTURES — POWER &amp; REGULATION BLOCK DIAGRAM</text>
+<text x="34" y="66" font-size="13.5" fill="#555">Separating the primary power path from the oscillation / feedback loop across Mechanical, Standard Quartz, Accutron 214, and Spring Drive.</text>
+
+<!-- ROW 1: MECHANICAL -->
+<text x="34" y="114" font-size="15.5" font-weight="700" fill="#9a6b12">MECHANICAL</text>
+<text x="34" y="134" font-size="12.5" fill="#666">purely mechanical, no cell</text>
+<g text-anchor="middle">
+  <rect x="200" y="88" width="136" height="60" rx="8" fill="#fff" stroke="#b8860b" stroke-width="1.8"/>
+  <text x="268" y="114" font-size="14.5" font-weight="700" fill="#222">Mainspring</text>
+  <text x="268" y="134" font-size="12.5" fill="#555">mechanical power</text>
+  <line x1="336" y1="118" x2="368" y2="118" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="372" y="88" width="212" height="60" rx="8" fill="#fff" stroke="#b8860b" stroke-width="1.8"/>
+  <text x="478" y="114" font-size="14.5" font-weight="700" fill="#222">Going Train</text>
+  <text x="478" y="134" font-size="12.5" fill="#555">drives hands directly</text>
+  <line x1="584" y1="118" x2="848" y2="118" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="852" y="88" width="152" height="60" rx="8" fill="#fff" stroke="#b8860b" stroke-width="1.8"/>
+  <text x="928" y="114" font-size="14.5" font-weight="700" fill="#222">Hands</text>
+  <text x="928" y="134" font-size="12.5" fill="#555">5–10 beats/s</text>
+
+  <line x1="478" y1="150" x2="478" y2="170" stroke="#9a6b12" stroke-width="2" marker-start="url(#a10OL)" marker-end="url(#a10O)"/>
+  <rect x="275" y="172" width="620" height="40" rx="8" fill="#fffaf0" stroke="#b8860b" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="585" y="197" font-size="13" fill="#222"><tspan font-weight="700">Regulating branch:</tspan> Escapement ↔ Balance wheel + hairspring (releases torque in discrete beats)</text>
+</g>
+
+<!-- ROW 2: QUARTZ -->
+<text x="34" y="268" font-size="15.5" font-weight="700" fill="#1d5b8c">STANDARD QUARTZ</text>
+<text x="34" y="288" font-size="12.5" fill="#666">decoupled oscillator &amp; motor</text>
+<g text-anchor="middle">
+  <rect x="200" y="242" width="96" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="248" y="268" font-size="14.5" font-weight="700" fill="#222">Battery</text>
+  <text x="248" y="288" font-size="12.5" fill="#555">1.55 V</text>
+  <line x1="296" y1="272" x2="320" y2="272" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="324" y="242" width="204" height="60" rx="8" fill="#eef6fc" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="426" y="268" font-size="14.5" font-weight="700" fill="#1d5b8c">Integrated Circuit (IC)</text>
+  <text x="426" y="288" font-size="12.5" fill="#444">15-stage divider (2¹⁵) → 1 pulse/s</text>
+  <line x1="528" y1="272" x2="552" y2="272" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="556" y="242" width="144" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="628" y="268" font-size="14.5" font-weight="700" fill="#222">Stepper Motor</text>
+  <text x="628" y="288" font-size="12.5" fill="#555">Lavet (discrete)</text>
+  <line x1="700" y1="272" x2="724" y2="272" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="728" y="242" width="112" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="784" y="277" font-size="14.5" font-weight="700" fill="#222">Gear Train</text>
+  <line x1="840" y1="272" x2="864" y2="272" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="868" y="242" width="136" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="936" y="268" font-size="14.5" font-weight="700" fill="#222">Hands</text>
+  <text x="936" y="288" font-size="12.5" fill="#555">1 step/s</text>
+
+  <line x1="426" y1="304" x2="426" y2="324" stroke="#1d5b8c" stroke-width="2" marker-start="url(#a10BL)" marker-end="url(#a10B)"/>
+  <rect x="245" y="326" width="630" height="40" rx="8" fill="#f2f8fd" stroke="#1d5b8c" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="560" y="351" font-size="13" fill="#222"><tspan font-weight="700">Oscillator branch:</tspan> 32,768 Hz quartz crystal ↔ IC (piezoelectric feedback, bears zero hand load)</text>
+</g>
+
+<!-- ROW 3: ACCUTRON 214 -->
+<text x="34" y="426" font-size="15.5" font-weight="700" fill="#8b1a1a">ACCUTRON 214</text>
+<text x="34" y="446" font-size="12.5" fill="#666">no motor, no IC</text>
+<g text-anchor="middle">
+  <rect x="200" y="398" width="90" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
+  <text x="245" y="424" font-size="14.5" font-weight="700" fill="#222">Cell</text>
+  <text x="245" y="444" font-size="12.5" fill="#555">1.35 V</text>
+  <line x1="290" y1="428" x2="312" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="316" y="398" width="166" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
+  <text x="399" y="424" font-size="14" font-weight="700" fill="#222">1 Transistor + Coils</text>
+  <text x="399" y="444" font-size="12" fill="#555">drive &amp; phase-sensing</text>
+
+  <line x1="484" y1="428" x2="516" y2="428" stroke="#8b1a1a" stroke-width="2.6" marker-start="url(#a10RL)" marker-end="url(#a10R)"/>
+
+  <rect x="520" y="398" width="160" height="60" rx="8" fill="#fdf2f2" stroke="#8b1a1a" stroke-width="2"/>
+  <text x="600" y="424" font-size="14.5" font-weight="700" fill="#8b1a1a">360 Hz Tuning Fork</text>
+  <text x="600" y="444" font-size="12" fill="#444">oscillator + actuator</text>
+  <line x1="680" y1="428" x2="700" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="704" y="398" width="118" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
+  <text x="763" y="424" font-size="14" font-weight="700" fill="#222">Index Wheel</text>
+  <text x="763" y="444" font-size="12" fill="#555">300 teeth (jewel)</text>
+  <line x1="822" y1="428" x2="840" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="844" y="398" width="84" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
+  <text x="886" y="433" font-size="13" font-weight="700" fill="#222">Gear Train</text>
+  <line x1="928" y1="428" x2="942" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="946" y="398" width="66" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
+  <text x="979" y="424" font-size="13.5" font-weight="700" fill="#222">Hands</text>
+  <text x="979" y="444" font-size="11.5" fill="#555">360/s</text>
+
+  <text x="530" y="484" font-size="12.5" fill="#7a1010">↔ Self-sustaining feedback loop: vibrating tine magnets induce phase voltage into the transistor base</text>
+</g>
+
+<!-- ROW 4: SPRING DRIVE -->
+<text x="34" y="544" font-size="15.5" font-weight="700" fill="#1b6a48">SPRING DRIVE 9R</text>
+<text x="34" y="564" font-size="12.5" fill="#666">mainspring + EM brake</text>
+<g text-anchor="middle">
+  <rect x="200" y="518" width="136" height="60" rx="8" fill="#fff" stroke="#1b6a48" stroke-width="1.8"/>
+  <text x="268" y="544" font-size="14.5" font-weight="700" fill="#222">Mainspring</text>
+  <text x="268" y="564" font-size="12.5" fill="#555">mechanical power</text>
+  <line x1="336" y1="548" x2="368" y2="548" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="372" y="518" width="212" height="60" rx="8" fill="#fff" stroke="#1b6a48" stroke-width="1.8"/>
+  <text x="478" y="544" font-size="14.5" font-weight="700" fill="#222">Going Train</text>
+  <text x="478" y="564" font-size="12.5" fill="#555">continuous unidirectional spin</text>
+  <line x1="584" y1="548" x2="848" y2="548" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
+
+  <rect x="852" y="518" width="152" height="60" rx="8" fill="#fff" stroke="#1b6a48" stroke-width="1.8"/>
+  <text x="928" y="544" font-size="14.5" font-weight="700" fill="#222">Hands</text>
+  <text x="928" y="564" font-size="12.5" font-weight="700" fill="#1b6a48">true glide (0 steps)</text>
+
+  <line x1="478" y1="580" x2="478" y2="600" stroke="#1b6a48" stroke-width="2" marker-start="url(#a10GrL)" marker-end="url(#a10Gr)"/>
+  <rect x="260" y="602" width="640" height="40" rx="8" fill="#f1faf5" stroke="#1b6a48" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text x="580" y="627" font-size="13" fill="#222"><tspan font-weight="700">Tri-Synchro Regulator:</tspan> Glide wheel (8 rev/s) generates power for 32,768 Hz quartz + IC → EM brake</text>
+</g>
+
+<text x="34" y="672" font-size="12" fill="#666">Original diagram — mechanism sources: Bulova Manual 214 &amp; 1969 FAQ; Bulova Manual 242; Grand Seiko Spring Drive (9R).</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 540" width="1010" height="540" role="img" aria-labelledby="t d" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<title id="t">Seconds-hand beats within 1.0 second — from 1 step to continuous glide</title>
+<desc id="d">Comparing seconds-hand beat granularity across Standard Quartz, Grand Seiko 9F Twin Pulse, 28,800 vph Mechanical, Bulova Precisionist 262 kHz, Accutron 214 (360 Hz), and Spring Drive 9R.</desc>
+<rect width="1010" height="540" fill="#faf8f4"/>
+<text x="32" y="38" font-size="22" fill="#7a1010" font-weight="700">HOW MANY STEPS DOES THE SECONDS HAND TAKE IN 1 SECOND?</text>
+<text x="32" y="61" font-size="13.5" fill="#555555">Each tick marks one discrete advance (and angular step on a 360° dial) across (0 s → 1 s], plotted on a single unified time axis.</text>
+
+<line x1="250" y1="94" x2="720" y2="94" stroke="#666666" stroke-width="1.5"/>
+<line x1="250" y1="88" x2="250" y2="100" stroke="#666666" stroke-width="1.5"/>
+<line x1="485" y1="90" x2="485" y2="98" stroke="#999999" stroke-width="1.2"/>
+<line x1="720" y1="88" x2="720" y2="100" stroke="#666666" stroke-width="1.5"/>
+<text x="250" y="83" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="700">0 s</text>
+<text x="485" y="83" font-size="12" fill="#888888" text-anchor="middle">0.5 s</text>
+<text x="720" y="83" font-size="12.5" fill="#666666" text-anchor="middle" font-weight="700">1 s</text>
+
+<text x="32" y="140" font-size="14.5" fill="#222222" font-weight="700">Standard Quartz</text>
+<line x1="250" y1="135" x2="720" y2="135" stroke="#d9d0c0" stroke-width="4"/>
+<circle cx="720" cy="135" r="6" fill="#1f5f8b"/>
+<line x1="720" y1="123" x2="720" y2="147" stroke="#1f5f8b" stroke-width="2"/>
+<text x="740" y="133" font-size="13.5" fill="#1f5f8b" font-weight="700">1 step/s (6°/step)</text>
+<text x="740" y="150" font-size="12" fill="#666666">ticks once per second</text>
+
+<text x="32" y="202" font-size="14.5" fill="#222222" font-weight="700">Grand Seiko 9F</text>
+<text x="32" y="218" font-size="11.5" fill="#666666">Twin Pulse Control Motor</text>
+<line x1="250" y1="197" x2="720" y2="197" stroke="#d9d0c0" stroke-width="4"/>
+<circle cx="708" cy="197" r="5.5" fill="#1f5f8b"/>
+<line x1="708" y1="185" x2="708" y2="209" stroke="#1f5f8b" stroke-width="2"/>
+<circle cx="720" cy="197" r="5.5" fill="#1f5f8b"/>
+<line x1="720" y1="185" x2="720" y2="209" stroke="#1f5f8b" stroke-width="2"/>
+<text x="740" y="194" font-size="13.5" fill="#1f5f8b" font-weight="700">2 consecutive steps/s (= 6°)</text>
+<text x="740" y="211" font-size="12" fill="#666666">high torque for heavy hands [ANL]</text>
+
+<text x="32" y="264" font-size="14.5" fill="#222222" font-weight="700">Mechanical 28,800 vph</text>
+<line x1="250" y1="259" x2="720" y2="259" stroke="#d9d0c0" stroke-width="4"/>
+<circle cx="308.8" cy="259" r="5.5" fill="#c9a227"/><line x1="308.8" y1="248" x2="308.8" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="367.5" cy="259" r="5.5" fill="#c9a227"/><line x1="367.5" y1="248" x2="367.5" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="426.3" cy="259" r="5.5" fill="#c9a227"/><line x1="426.3" y1="248" x2="426.3" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="485.0" cy="259" r="5.5" fill="#c9a227"/><line x1="485.0" y1="248" x2="485.0" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="543.8" cy="259" r="5.5" fill="#c9a227"/><line x1="543.8" y1="248" x2="543.8" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="602.5" cy="259" r="5.5" fill="#c9a227"/><line x1="602.5" y1="248" x2="602.5" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="661.3" cy="259" r="5.5" fill="#c9a227"/><line x1="661.3" y1="248" x2="661.3" y2="270" stroke="#c9a227" stroke-width="2"/>
+<circle cx="720.0" cy="259" r="5.5" fill="#c9a227"/><line x1="720.0" y1="248" x2="720.0" y2="270" stroke="#c9a227" stroke-width="2"/>
+<text x="740" y="256" font-size="13.5" fill="#9c7300" font-weight="700">8 beats/s (0.75°/beat)</text>
+<text x="740" y="273" font-size="12" fill="#666666">discrete stutter visible to eye</text>
+
+<text x="32" y="324" font-size="14.5" fill="#222222" font-weight="700">Precisionist 262 kHz</text>
+<line x1="250" y1="319" x2="720" y2="319" stroke="#d9d0c0" stroke-width="4"/>
+<line x1="279.4" y1="309" x2="279.4" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="308.8" y1="309" x2="308.8" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="338.1" y1="309" x2="338.1" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="367.5" y1="309" x2="367.5" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="396.9" y1="309" x2="396.9" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="426.3" y1="309" x2="426.3" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="455.6" y1="309" x2="455.6" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="485.0" y1="309" x2="485.0" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="514.4" y1="309" x2="514.4" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="543.8" y1="309" x2="543.8" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="573.1" y1="309" x2="573.1" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="602.5" y1="309" x2="602.5" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="631.9" y1="309" x2="631.9" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="661.3" y1="309" x2="661.3" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="690.6" y1="309" x2="690.6" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<line x1="720.0" y1="309" x2="720.0" y2="329" stroke="#1f5f8b" stroke-width="2.5"/>
+<text x="740" y="316" font-size="13.5" fill="#1f5f8b" font-weight="700">16 beats/s (0.375°/beat)</text>
+<text x="740" y="333" font-size="12" fill="#666666">0.079 mm tip step — micro-jitter visible up close</text>
+
+<text x="32" y="384" font-size="14.5" fill="#7a1010" font-weight="700">Accutron 214 (360 Hz)</text>
+<rect x="250" y="372" width="470" height="14" rx="3" fill="#7a1010"/>
+<line x1="250" y1="372" x2="720" y2="372" stroke="#faf8f4" stroke-width="1" stroke-dasharray="1 2"/>
+<text x="485" y="403" font-size="12" fill="#7a1010" text-anchor="middle" font-weight="700">360 micro-steps/s (index finger pushes 300-tooth wheel — no stepper motor)</text>
+<text x="740" y="376" font-size="13.5" fill="#7a1010" font-weight="700">360 pushes/s (0.0167°)</text>
+<text x="740" y="393" font-size="12" fill="#666666">3.5 µm step — indistinguishable from glide</text>
+
+<text x="32" y="446" font-size="14.5" fill="#1e6f50" font-weight="700">Spring Drive 9R</text>
+<rect x="250" y="434" width="470" height="14" rx="7" fill="#1e6f50"/>
+<text x="485" y="465" font-size="12" fill="#1e6f50" text-anchor="middle" font-weight="700">continuous stepless glide (electromagnetic brake on glide wheel)</text>
+<text x="740" y="438" font-size="13.5" fill="#1e6f50" font-weight="700">0 steps (true glide)</text>
+<text x="740" y="455" font-size="12" fill="#666666">continuous, zero discrete ticks</text>
+
+<rect x="32" y="482" width="916" height="32" rx="6" fill="#fff6ee" stroke="#d9d0c0" stroke-width="1.2"/>
+<text x="490" y="503" font-size="13.5" fill="#7a1010" text-anchor="middle" font-weight="700">Accutron 214 uses 360 micro-steps/s; Spring Drive glides with 0 steps. Sweep smoothness is visual, separate from accuracy.</text>
+<text x="32" y="530" font-size="12" fill="#666666">Original diagram — sources: Manual 242 (1 pulse/s); Grand Seiko 9F &amp; 9R; Wiki Balance wheel (8 bps); Caliber Corner 8101 (16 bps); FAQ 1969 (360 Hz).</text>
+</svg>
