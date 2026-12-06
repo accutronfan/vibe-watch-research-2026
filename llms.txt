@@ -1,28 +1,24 @@
 # A VIBE Research on the Place of Bulova Accutron Watches in 2026
 
-> Bulova Accutron for Newcomers, English edition. Horological research on Bulova Accutron (1952–2026), compared with 148 watch manufactures and independents and 380 deep caliber dossiers. Claims carry evidence tags, analysis is kept apart from sources, and gaps are marked.
+> A blog about Bulova Accutron, above all the 1960 calibre 214, placed next to every watch movement with a first, a record or a one-of-a-kind. Every figure carries a source link. Independent research, not affiliated with any brand.
+> AI-assisted research, offered as a starting point: a place to pick up keywords, to be read on in the cited pages. Corrections are welcome: https://github.com/accutronfan/vibe-watch-research-2026/issues
+> Website: https://accutronfan.github.io/vibe-watch-research-2026/
 
-> AI-assisted research, offered as a starting point: a place to pick up keywords for further research, to be read on in the cited pages directly. Independent work, not affiliated with any brand. Corrections are welcome: https://github.com/accutronfan/vibe-watch-research-2026/issues
-> Website (GitHub Pages): https://accutronfan.github.io/vibe-watch-research-2026/
+## Posts (HTML page, Markdown source, one line)
+- [How the Accutron 214 works: a steel fork that pushed the gears 360 times a second](chapters/accutron-360hz.html) ([md](md/01_accutron-214-how-it-works.md)): No balance wheel, no hairspring, no escapement. In 1960 a tuning fork moved the seconds hand 360 times a second, and the fork itself turned the wheels.
+- [Made by the million: how Bulova built the Accutron](chapters/made-by-the-million.html) ([md](md/02_made-by-the-million.md)): More than 400,000 calibre 214 movements by 1968, and a tuning-fork line past four million. What the numbers say about how it was made, and what the sources do not say.
+- [What a minute a month cost in 1960](chapters/price-of-a-minute-a-month.html) ([md](md/03_price-of-a-minute-a-month.md)): The Accutron was guaranteed to one minute a month. It was not a cheap watch when it launched, and the sources say something more interesting than "accuracy for everyone at a low price".
+- [Every movement with a first or a record to its name, beside the Accutron](chapters/timeline.html) ([md](md/04_timeline.md)): Sixty-two cards from 1510 to 2026, each answering the same six questions. The Accutron's card is the one where the part that keeps the time also drives the wheels, at 360 Hz, in 1960.
+- [How smooth is smooth? The seconds hand from one step a second to a glide](chapters/seconds-hand-smoothness.html) ([md](md/05_seconds-hand-smoothness.md)): One step of the Accutron's seconds hand moves its tip by about 3.5 micrometres, a twenty-fifth of what the eye can tell apart at reading distance. The arithmetic takes a minute, and it sorts every kind of watch.
+- [Buying a vintage Accutron: four traps, and why there are so few fake movements](chapters/buying-a-vintage-accutron.html) ([md](md/06_buying-a-vintage-accutron.md)): Most of the 214 Spaceviews on sale today began life with a dial. That is the first of four traps. The other three are easier to spot once you know how to read the back of the case.
+- [The movements under everything else: ébauche houses and workhorse calibres](chapters/workhorse-movements.html) ([md](md/07_workhorse-movements.md)): Bulova cut its own hardest parts, which was rare. Most watches, then and now, run on movements bought from a specialist factory. That supply chain explains why the Accutron is hard to keep and almost everything else is easy.
+- [What a name is worth: Swatch, the MoonSwatch, and the second Accutron](chapters/swatch-moonswatch-and-the-accutron-name.html) ([md](md/08_swatch-moonswatch-and-the-accutron-name.md)): Swatch saved the Swiss watch industry with a plastic watch of 51 parts, then sold millions of them. The Accutron name came back in 2020 on a steel watch. What a reissue can carry, and what it cannot, is the subject here.
+- [Chinese and Swiss: two industries, and the question of value](chapters/chinese-and-swiss-movements.html) ([md](md/09_chinese-and-swiss-movements.md)): China exports about 600 million watches a year and earns less by them than Switzerland earns from fewer than 15 million. The gap is not quality alone, and it is not only a Swiss story.
+- [A glossary for reading the tables](chapters/glossary.html) ([md](md/10_glossary.md)): Sixteen words that the other posts use and that sellers use loosely. A buyer who knows them cannot be talked past them.
 
-## Dual-Format Distribution
-- **AI-Readable Markdown (`/md/`):** UTF-8 Markdown with inline source links and evidence tags (`[SRC]` verified source, `[ANL]` physical/technical analysis, `[PHY]` textbook physics, `COM` community reference, `no reliable data found` for gaps).
-- **Human Web Edition (`index.html`, `chapters/*.html`):** Static GitHub Pages HTML rendered from the same Markdown source of truth, with synchronized English SVG technical diagrams (`/diagrams/`).
+## Diagrams
+- [Four movement architectures: power and regulation](diagrams/10_block_diagrams_four_architectures.svg)
+- [Seconds-hand beat rates in 1.0 second](diagrams/11_seconds_hand_beat_rates.svg)
 
-## Terminology Standard
-- [Horological Glossary VI -> EN](md/GLOSSARY_EN.md)
-
-## Published English Markdown Chapters (Synchronized & Parity-Audited)
-- [Preface, Six Value Axes & Chronological Movement Evolution Timeline (1510–2026)](md/00_opening_value_timeline.md)
-- [Section 7K.26 — Seconds-Hand Smoothness: 1 Step/s, 4 bps VH31, 16 bps 262 kHz, Seiko 5S21A/5S42A Viscous-Damped Sweep, Accutron 360 Hz, and Spring Drive](md/7K_26_seconds_hand_smoothness.md)
-- [Section 7K.27 — Mod Movements, Workhorse Calibers, and Historic Ébauche Houses (FHF, A. Schild, Venus, Seiko NH35/7S26, Miyota 8215/9015, Sea-Gull ST19/ST2130)](md/7K_27_mod_movements_and_ebauche_houses.md)
-- [Section 7K.28 — Swatch & MoonSwatch (2022), Vacheron Constantin & Holy Trinity Ownership Reality, and Accutron DNA (2020) Steel Case vs. Forged Carbon Dial](md/7K_28_swatch_moonswatch_ownership_and_dna_case.md)
-- [Section 7K.29 — Beginner Horology Glossary (16 Terms), Technical Banter 🐧 (Wins · Intentional Trade-Offs · Real Losses), and Vintage Accutron Origin & Counterfeit Audit](md/7K_29_beginner_glossary_penguin_banter_and_counterfeit_audit.md)
-- [Section 7K.30 — Chinese vs. Swiss Watchmaking in Horological Media & Flagship / Rule-Breaking / Rare-Prototype Map of 32 Major Brands](md/7K_30_chinese_vs_swiss_and_brand_icons_map.md)
-
-English text covers 6 of the 27 chapters (the preface and sections 7K.26–7K.30). The other 21 chapters exist in Vietnamese only and are not published here.
-
-
-## English Technical Diagrams (SVG)
-- [Four Movement Architectures — Block Diagram](diagrams/10_block_diagrams_four_architectures.svg)
-- [Seconds-Hand Beat Rates in 1.0 Second](diagrams/11_seconds_hand_beat_rates.svg)
+## Sources
+- [Every page cited, by post](sources.html)
