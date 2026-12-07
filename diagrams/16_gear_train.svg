@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+  <marker id="ar4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#555"/></marker>
+  <marker id="ar4R" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#8b1a1a"/></marker>
+</defs>
+<rect width="1200" height="580" fill="#faf8f5"/>
+<text x="40" y="46" font-size="25" font-weight="700" fill="#7a1010">THE GEAR TRAIN OF THE ACCUTRON 214: TEETH AND RATIOS</text>
+<text x="40" y="72" font-size="14" fill="#555">Checked in arithmetic: in every cycle of the 360 Hz fork the index wheel gains one tooth. Tooth numbers as on the Accutron Watch Page's 214 page.</text>
+
+<!-- Top row of 5 wheels -->
+<g text-anchor="middle">
+  <rect x="30" y="114" width="200" height="118" rx="10" fill="#fdf2f2" stroke="#8b1a1a" stroke-width="2.2"/>
+  <text x="130" y="142" font-size="15" font-weight="700" fill="#7a1010">Index wheel</text>
+  <text x="130" y="166" font-size="13.5" fill="#333">300 teeth · pinion 6</text>
+  <text x="130" y="188" font-size="13.5" font-weight="700" fill="#7a1010">1.2 turns a second</text>
+  <text x="130" y="208" font-size="12" fill="#666">(72 a minute · 4,320 an hour)</text>
+  <line x1="230" y1="173" x2="262" y2="173" stroke="#8b1a1a" stroke-width="2.2" marker-end="url(#ar4R)"/>
+
+  <rect x="266" y="114" width="200" height="118" rx="10" fill="#fff" stroke="#bbb" stroke-width="1.6"/>
+  <text x="366" y="142" font-size="15" font-weight="700" fill="#222">Second wheel</text>
+  <text x="366" y="166" font-size="13.5" fill="#333">48 teeth · pinion 7</text>
+  <text x="366" y="188" font-size="13.5" font-weight="700" fill="#333">9 turns a minute</text>
+  <text x="366" y="208" font-size="12" fill="#666">(no seconds hand on this wheel)</text>
+  <line x1="466" y1="173" x2="498" y2="173" stroke="#555" stroke-width="2" marker-end="url(#ar4)"/>
+
+  <rect x="502" y="114" width="200" height="118" rx="10" fill="#fff" stroke="#bbb" stroke-width="1.6"/>
+  <text x="602" y="142" font-size="15" font-weight="700" fill="#222">Third wheel</text>
+  <text x="602" y="166" font-size="13.5" fill="#333">54 teeth · pinion 6</text>
+  <text x="602" y="188" font-size="13.5" font-weight="700" fill="#333">70 turns an hour</text>
+  <text x="602" y="208" font-size="12" fill="#666">(1 1/6 turns a minute)</text>
+  <line x1="702" y1="173" x2="734" y2="173" stroke="#555" stroke-width="2" marker-end="url(#ar4)"/>
+
+  <rect x="738" y="114" width="200" height="118" rx="10" fill="#fff" stroke="#bbb" stroke-width="1.6"/>
+  <text x="838" y="142" font-size="15" font-weight="700" fill="#222">Fourth wheel</text>
+  <text x="838" y="166" font-size="13.5" fill="#333">45 teeth · pinion 6</text>
+  <text x="838" y="188" font-size="13.5" font-weight="700" fill="#333">9 1/3 turns an hour</text>
+  <text x="838" y="208" font-size="12" fill="#666">(about 9.33 turns an hour)</text>
+  <line x1="938" y1="173" x2="970" y2="173" stroke="#555" stroke-width="2" marker-end="url(#ar4)"/>
+
+  <rect x="974" y="114" width="196" height="118" rx="10" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
+  <text x="1072" y="142" font-size="15" font-weight="700" fill="#1d5b8c">Centre wheel</text>
+  <text x="1072" y="166" font-size="13.5" fill="#333">56 teeth</text>
+  <text x="1072" y="188" font-size="13.5" font-weight="700" fill="#1d5b8c">1 turn an hour</text>
+  <text x="1072" y="208" font-size="12" fill="#666">(the minute hand; 1,296,000:1)</text>
+</g>
+
+<!-- Branch down to Sweep Seconds Pinion (158) and Motion Works -->
+<line x1="602" y1="232" x2="602" y2="274" stroke="#9a6b12" stroke-width="2.2" marker-end="url(#ar4)"/>
+<rect x="404" y="278" width="396" height="96" rx="10" fill="#f7eedc" stroke="#c29538" stroke-width="1.8"/>
+<text x="602" y="305" font-size="15" font-weight="700" fill="#5e3e00" text-anchor="middle">Sweep-seconds pinion</text>
+<text x="602" y="329" font-size="13.5" fill="#333" text-anchor="middle">7 teeth: 70 × 6 ÷ 7 = 60 turns an hour</text>
+<text x="602" y="352" font-size="13.5" font-weight="700" fill="#7a1010" text-anchor="middle">= one turn a minute, in 360 steps a second</text>
+
+<line x1="1072" y1="232" x2="1072" y2="274" stroke="#1d5b8c" stroke-width="2.2" marker-end="url(#ar4)"/>
+<rect x="830" y="278" width="340" height="96" rx="10" fill="#fff" stroke="#bbb" stroke-width="1.6"/>
+<text x="1000" y="305" font-size="15" font-weight="700" fill="#222" text-anchor="middle">Motion works (to the hour hand)</text>
+<text x="1000" y="329" font-size="13.5" fill="#444" text-anchor="middle">cannon pinion → minute wheel → hour wheel</text>
+<text x="1000" y="352" font-size="13.5" font-weight="700" fill="#1d5b8c" text-anchor="middle">12:1 → one turn in 12 hours</text>
+
+<!-- Verification box -->
+<rect x="30" y="402" width="1140" height="148" rx="10" fill="#fff" stroke="#d8cfc2" stroke-width="1.5"/>
+<text x="52" y="434" font-size="16" font-weight="700" fill="#7a1010">THE ARITHMETIC: WHY ONE CYCLE OF THE FORK IS EXACTLY ONE TOOTH</text>
+<text x="52" y="464" font-size="14" fill="#222">• From the fork to the centre wheel (minute hand) the reduction is (56 × 45 × 54 × 48 × 300) ÷ (6 × 6 × 7 × 6) = <tspan font-weight="700">1,296,000</tspan>.</text>
+<text x="52" y="492" font-size="14" fill="#222">• In one hour (3,600 seconds) a fork at 360 Hz vibrates 3,600 × 360 = <tspan font-weight="700">1,296,000 times</tspan>, so one cycle is one tooth, exactly.</text>
+<text x="52" y="520" font-size="13.5" fill="#555">• The seconds hand sits on the sweep pinion: one turn a minute, moved in 360 steps in each second by the fork.</text>
+</svg>

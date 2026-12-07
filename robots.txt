@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://accutronfan.github.io/vibe-watch-research-2026/sitemap.xml

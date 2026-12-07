@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 575" width="1200" height="575" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+  <marker id="ar5R" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#8b1a1a"/></marker>
+  <marker id="ar5B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#1d5b8c"/></marker>
+</defs>
+<rect width="1200" height="575" fill="#faf8f5"/>
+<text x="40" y="46" font-size="25" font-weight="700" fill="#7a1010">HOW THE 214 COUNTS: FOUR MOMENTS IN ONE CYCLE OF THE FORK</text>
+<text x="40" y="72" font-size="14" fill="#555">The index jewel (red) is carried by the fork; the pawl jewel (blue) is held on a fixed bridge and rests on the toothed rim of the index wheel.</text>
+
+<!-- PANEL 1 -->
+<g>
+  <rect x="26" y="96" width="272" height="314" rx="10" fill="#fff" stroke="#d5cec2" stroke-width="1.5"/>
+  <text x="80" y="128" font-size="14" font-weight="700" fill="#7a1010" text-anchor="middle">fork moves right →</text>
+  <line x1="42" y1="142" x2="128" y2="142" stroke="#8b1a1a" stroke-width="3" marker-end="url(#ar5R)"/>
+  <!-- Ratchet rim -->
+  <path d="M36,398 L47,387 L47,398 M52,398 L63,387 L63,398 M68,398 L79,387 L79,398 M84,398 L95,387 L95,398 M100,398 L111,387 L111,398 M116,398 L127,387 L127,398 M132,398 L143,387 L143,398 M148,398 L159,387 L159,398 M164,398 L175,387 L175,398 M180,398 L191,387 L191,398 M196,398 L207,387 L207,398 M212,398 L223,387 L223,398 M228,398 L239,387 L239,398 M244,398 L255,387 L255,398 M260,398 L271,387 L271,398 M276,398 L287,387 L287,398" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="26" y1="398" x2="298" y2="398" stroke="#666" stroke-width="2"/>
+  <!-- Index finger pushing right -->
+  <line x1="88" y1="168" x2="144" y2="385" stroke="#b52020" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="137" y="378" width="14" height="14" rx="2" fill="#c4143a"/>
+  <!-- Pawl riding gently over tooth crest -->
+  <line x1="256" y1="168" x2="206" y2="380" stroke="#1d5b8c" stroke-width="4" stroke-linecap="round"/>
+  <rect x="199" y="373" width="14" height="14" rx="2" fill="#1d5b8c"/>
+  <!-- Clean non-overlapping labels -->
+  <text x="175" y="218" font-size="12.5" font-weight="700" fill="#1d5b8c" text-anchor="middle">pawl finger</text>
+  <text x="175" y="236" font-size="12" fill="#555" text-anchor="middle">rides over a tooth</text>
+  <text x="162" y="434" font-size="13.5" font-weight="700" fill="#222" text-anchor="middle">① Fork moves right: the index jewel pushes</text>
+  <text x="162" y="454" font-size="13" fill="#444" text-anchor="middle">the wheel forward</text>
+</g>
+
+<!-- PANEL 2 -->
+<g>
+  <rect x="318" y="96" width="272" height="314" rx="10" fill="#fff" stroke="#d5cec2" stroke-width="1.5"/>
+  <text x="454" y="128" font-size="14" font-weight="700" fill="#1d5b8c" text-anchor="middle">end of the push</text>
+  <path d="M328,398 L339,387 L339,398 M344,398 L355,387 L355,398 M360,398 L371,387 L371,398 M376,398 L387,387 L387,398 M392,398 L403,387 L403,398 M408,398 L419,387 L419,398 M424,398 L435,387 L435,398 M440,398 L451,387 L451,398 M456,398 L467,387 L467,398 M472,398 L483,387 L483,398 M488,398 L499,387 L499,398 M504,398 L515,387 L515,398 M520,398 L531,387 L531,398 M536,398 L547,387 L547,398 M552,398 L563,387 L563,398 M568,398 L579,387 L579,398" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="318" y1="398" x2="590" y2="398" stroke="#666" stroke-width="2"/>
+  <!-- Index at furthest right -->
+  <line x1="392" y1="168" x2="444" y2="385" stroke="#b52020" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="437" y="378" width="14" height="14" rx="2" fill="#c4143a"/>
+  <!-- Pawl drops into gullet -->
+  <line x1="548" y1="168" x2="494" y2="386" stroke="#1d5b8c" stroke-width="4" stroke-linecap="round"/>
+  <rect x="487" y="381" width="14" height="14" rx="2" fill="#1d5b8c"/>
+  <line x1="518" y1="322" x2="504" y2="368" stroke="#1d5b8c" stroke-width="2" marker-end="url(#ar5B)"/>
+  <!-- Clean non-overlapping label to the LEFT of pawl -->
+  <text x="456" y="218" font-size="12.5" font-weight="700" fill="#1d5b8c" text-anchor="middle">pawl drops into a gap</text>
+  <text x="456" y="236" font-size="12" fill="#555" text-anchor="middle">blocks the way back</text>
+  <text x="454" y="434" font-size="13.5" font-weight="700" fill="#222" text-anchor="middle">② End of the push: the pawl jewel has slipped</text>
+  <text x="454" y="454" font-size="13" fill="#444" text-anchor="middle">behind the next tooth</text>
+</g>
+
+<!-- PANEL 3 -->
+<g>
+  <rect x="610" y="96" width="272" height="314" rx="10" fill="#fff" stroke="#d5cec2" stroke-width="1.5"/>
+  <text x="698" y="128" font-size="14" font-weight="700" fill="#7a1010" text-anchor="middle">← fork returns left</text>
+  <line x1="744" y1="142" x2="656" y2="142" stroke="#8b1a1a" stroke-width="3" marker-end="url(#ar5R)"/>
+  <path d="M620,398 L631,387 L631,398 M636,398 L647,387 L647,398 M652,398 L663,387 L663,398 M668,398 L679,387 L679,398 M684,398 L695,387 L695,398 M700,398 L711,387 L711,398 M716,398 L727,387 L727,398 M732,398 L743,387 L743,398 M748,398 L759,387 L759,398 M764,398 L775,387 L775,398 M780,398 L791,387 L791,398 M796,398 L807,387 L807,398 M812,398 L823,387 L823,398 M828,398 L839,387 L839,398 M844,398 L855,387 L855,398 M860,398 L871,387 L871,398" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="610" y1="398" x2="882" y2="398" stroke="#666" stroke-width="2"/>
+  <!-- Index returning left, riding over back of tooth -->
+  <line x1="664" y1="168" x2="710" y2="378" stroke="#b52020" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="703" y="371" width="14" height="14" rx="2" fill="#c4143a"/>
+  <!-- Pawl firmly holding -->
+  <line x1="840" y1="168" x2="786" y2="386" stroke="#1d5b8c" stroke-width="4" stroke-linecap="round"/>
+  <rect x="779" y="381" width="14" height="14" rx="2" fill="#1d5b8c"/>
+  <!-- Labels placed cleanly in open space -->
+  <text x="652" y="294" font-size="12" font-weight="700" fill="#8b1a1a" text-anchor="middle">index jewel</text>
+  <text x="652" y="311" font-size="12" fill="#555" text-anchor="middle">slides back</text>
+  <text x="752" y="294" font-size="12" font-weight="700" fill="#1d5b8c" text-anchor="middle">pawl holds</text>
+  <text x="752" y="311" font-size="12" fill="#555" text-anchor="middle">no back turn</text>
+  <text x="746" y="434" font-size="13.5" font-weight="700" fill="#222" text-anchor="middle">③ Fork returns: the index jewel slides back</text>
+  <text x="746" y="454" font-size="13" fill="#444" text-anchor="middle">and the wheel comes to rest on the pawl jewel</text>
+</g>
+
+<!-- PANEL 4: ACCURATE AMPLITUDE WINDOW -->
+<g>
+  <rect x="902" y="96" width="272" height="314" rx="10" fill="#fdf8f0" stroke="#c29538" stroke-width="1.8"/>
+  <text x="1038" y="148" font-size="22" font-weight="700" fill="#7a1010" text-anchor="middle">1 cycle = 1 tooth</text>
+  <text x="1038" y="180" font-size="17" font-weight="700" fill="#222" text-anchor="middle">= 1/300 of a turn</text>
+  <text x="1038" y="216" font-size="14.5" fill="#444" text-anchor="middle">360 pushes a second = 21,600 steps</text>
+  <text x="1038" y="236" font-size="14.5" fill="#444" text-anchor="middle">for one turn of the seconds hand</text>
+  <rect x="920" y="262" width="236" height="122" rx="8" fill="#fff" stroke="#d5b884" stroke-width="1.4"/>
+  <text x="1038" y="286" font-size="13" font-weight="700" fill="#7a1010" text-anchor="middle">HOW MUCH SWING IT TOLERATES</text>
+  <text x="1038" y="308" font-size="12.2" fill="#333" text-anchor="middle">The index jewel travels about two teeth.</text>
+  <text x="1038" y="323" font-size="12.2" fill="#333" text-anchor="middle">Between just over one tooth and</text>
+  <text x="1038" y="340" font-size="12.2" fill="#333" text-anchor="middle">just under three, the wheel gains</text>
+  <text x="1038" y="357" font-size="12.2" fill="#333" text-anchor="middle">one tooth in every cycle.</text>
+  <text x="1038" y="374" font-size="12.2" fill="#8b1a1a" text-anchor="middle">At three teeth it gains three.</text>
+  
+  <text x="1038" y="434" font-size="13.5" font-weight="700" fill="#222" text-anchor="middle">④ Steady over a wide range of swing</text>
+  <text x="1038" y="454" font-size="13" fill="#444" text-anchor="middle">(the hands run fast only beyond it)</text>
+</g>
+
+<text x="40" y="514" font-size="12.5" fill="#666">Source: the 218 Technical Manual of 1966, as quoted by the Accutron Watch Page: in each cycle the index wheel advances one and a half teeth, then draws back half a tooth.</text>
+<text x="40" y="536" font-size="12.5" fill="#666">Drawing made for this page, with the teeth and the jewels enlarged. On the real wheel one tooth is about 25 µm wide (calculated).</text>
+</svg>

@@ -1,24 +1,53 @@
 # A VIBE Research on the Place of Bulova Accutron Watches in 2026
 
-> A blog about Bulova Accutron, above all the 1960 calibre 214, placed next to every watch movement with a first, a record or a one-of-a-kind. Every figure carries a source link. Independent research, not affiliated with any brand.
+> One long article about the Bulova Accutron 214, the 1960 watch whose tuning fork moved the seconds hand 360 times a second, placed next to every watch movement with a first, a record or a one-of-a-kind. Every figure carries a source link. Independent research, not affiliated with any brand.
 > AI-assisted research, offered as a starting point: a place to pick up keywords, to be read on in the cited pages. Corrections are welcome: https://github.com/accutronfan/vibe-watch-research-2026/issues
 > Website: https://accutronfan.github.io/vibe-watch-research-2026/
 
-## Posts (HTML page, Markdown source, one line)
-- [How the Accutron 214 works: a steel fork that pushed the gears 360 times a second](chapters/accutron-360hz.html) ([md](md/01_accutron-214-how-it-works.md)): No balance wheel, no hairspring, no escapement. In 1960 a tuning fork moved the seconds hand 360 times a second, and the fork itself turned the wheels.
-- [Made by the million: how Bulova built the Accutron](chapters/made-by-the-million.html) ([md](md/02_made-by-the-million.md)): More than 400,000 calibre 214 movements by 1968, and a tuning-fork line past four million. What the numbers say about how it was made, and what the sources do not say.
-- [What a minute a month cost in 1960](chapters/price-of-a-minute-a-month.html) ([md](md/03_price-of-a-minute-a-month.md)): The Accutron was guaranteed to one minute a month. It was not a cheap watch when it launched, and the sources say something more interesting than "accuracy for everyone at a low price".
-- [Every movement with a first or a record to its name, beside the Accutron](chapters/timeline.html) ([md](md/04_timeline.md)): Sixty-two cards from 1510 to 2026, each answering the same six questions. The Accutron's card is the one where the part that keeps the time also drives the wheels, at 360 Hz, in 1960.
-- [How smooth is smooth? The seconds hand from one step a second to a glide](chapters/seconds-hand-smoothness.html) ([md](md/05_seconds-hand-smoothness.md)): One step of the Accutron's seconds hand moves its tip by about 3.5 micrometres, a twenty-fifth of what the eye can tell apart at reading distance. The arithmetic takes a minute, and it sorts every kind of watch.
-- [Buying a vintage Accutron: four traps, and why there are so few fake movements](chapters/buying-a-vintage-accutron.html) ([md](md/06_buying-a-vintage-accutron.md)): Most of the 214 Spaceviews on sale today began life with a dial. That is the first of four traps. The other three are easier to spot once you know how to read the back of the case.
-- [The movements under everything else: ébauche houses and workhorse calibres](chapters/workhorse-movements.html) ([md](md/07_workhorse-movements.md)): Bulova cut its own hardest parts, which was rare. Most watches, then and now, run on movements bought from a specialist factory. That supply chain explains why the Accutron is hard to keep and almost everything else is easy.
-- [What a name is worth: Swatch, the MoonSwatch, and the second Accutron](chapters/swatch-moonswatch-and-the-accutron-name.html) ([md](md/08_swatch-moonswatch-and-the-accutron-name.md)): Swatch saved the Swiss watch industry with a plastic watch of 51 parts, then sold millions of them. The Accutron name came back in 2020 on a steel watch. What a reissue can carry, and what it cannot, is the subject here.
-- [Chinese and Swiss: two industries, and the question of value](chapters/chinese-and-swiss-movements.html) ([md](md/09_chinese-and-swiss-movements.md)): China exports about 600 million watches a year and earns less by them than Switzerland earns from fewer than 15 million. The gap is not quality alone, and it is not only a Swiss story.
-- [A glossary for reading the tables](chapters/glossary.html) ([md](md/10_glossary.md)): Sixteen words that the other posts use and that sellers use loosely. A buyer who knows them cannot be talked past them.
+## Sections (all on index.html; anchor and one line)
 
-## Diagrams
-- [Four movement architectures: power and regulation](diagrams/10_block_diagrams_four_architectures.svg)
-- [Seconds-hand beat rates in 1.0 second](diagrams/11_seconds_hand_beat_rates.svg)
+- [Who is writing, and why](index.html#hello): One month of reading about one cheap watch. What this page is, what it leaves out, and what it asks of you.
+- [Bulova, and the Accutron line](index.html#bulova-and-accutron): A New York jeweler that built a watch plant in Switzerland in 1912 and, in Wikipedia's words, the maker of the first national advertisement broadcast on radio. In 1960 it sold a watch with no balance wheel. The tuning-fork calibres one by one.
+- [What is inside a watch](index.html#inside-a-watch): Movement and calibre, where the power comes from, what keeps the time, what moves the hands, and where the Accutron 214 differs at each step.
+- [The numbers on a spec sheet](index.html#spec-sheet-numbers): Beats, hertz, amplitude, accuracy, chronometer certificates, power reserve, jewels, parts, hacking, shock, magnetism, positions, silicon and the four kinds of price, each with what it counts and what it leaves out.
+- [What a watch does besides telling the time](index.html#besides-telling-time): Complication, chronograph, flyback, tourbillon, the calendar family, a second time zone, remontoire and fusee, each defined in one place and tied to the Accutron line.
+- [The outside of a watch](index.html#the-outside): Case metals, crystal, luminous paint, dial and hands, bezel, crown, case size, straps and water resistance, with the words of a listing translated and the safety notes kept.
+- [Kinds of watch](index.html#kinds-of-watch): Diver's watch, dress watch, field watch, and the kinds of movement a watch can hold, each with the standard or the source that defines it.
+- [Words in a listing](index.html#words-in-a-listing): Serviced, NOS, polished, redialed, franken, conversion, box and papers, date code, reissue, homage, mod, fake, ébauche, in-house and manufacture, with the page that goes into each one.
+- [The line-up at a glance](index.html#at-a-glance): Sixty-two movements in one table, grouped by era: the watch, the problem of its day, the part that made its name, the seconds-hand steps, the price on record and the sources.
+- [The timeline of watch movements, 1510 to 2026](index.html#timeline): Sixty-two cards from 1510 to 2026, each answering the same questions. The Accutron's card is the one where the tuning fork keeps the time and drives the wheels itself, at 360 Hz, in 1960.
+- [Technology: the problem of 1960, and the 214](index.html#technology): What a watchmaker had to solve before 1960, how the tuning fork solved it, and who pushes the wheels in every kind of movement since.
+- [How smooth is smooth? The seconds hand from one step a second to a glide](index.html#seconds-hand-smoothness): One step of the Accutron's seconds hand moves its tip by about 3.5 micrometers, a twenty-fifth of what the eye can tell apart at reading distance. The arithmetic takes a minute, and it sorts every kind of watch.
+- [Ten questions put to Max Hetzel in 1999](index.html#hetzel-1999): The inventor of the Accutron answers ten questions on tape about plastic, jewels, magnets, 360 Hz and the index wheel. Told in my words, with a link to every clip.
+- [How hard it was to make](index.html#craft): Twelve moving parts, three of them very hard. What Bulova's own manual and factory film say about cutting the index wheel, cementing the jewels and adjusting the mechanism.
+- [Where it was made, and by whom](index.html#where-and-by-whom): Bienne for the idea and the prototypes, New York for the production, Japan for some of the 218s. The places are on record. The people who built the parts mostly are not.
+- [Materials, and the plastic that got called art](index.html#materials): An iron alloy for the fork, alnico magnets, copper wire 0.015 mm thick, and a plastic molding that one collector called a work of art. Also a correction about carbon.
+- [Design, the Spaceview and the hum](index.html#design): A round watch with no crown, a dial that is really the movement on show, and a sound the advertising sold. What the outside of the Accutron says about 1960.
+- [Proof in use: the guarantee, and who Bulova said approved it](index.html#proof-in-use): One minute a month in writing, a list of approvals in Bulova's own booklet, one museum example, and no chronometer certificate found.
+- [History and space: what an Accutron did up there](index.html#history-and-space): Satellite timers by Bulova's own account, a timer left on the Moon by one secondary source, a mechanical Bulova chronograph that walked on it, and why NASA issued an Omega.
+- [Influence: who paid Bulova for the fork](index.html#influence): Bulova licensed the tuning-fork movement to the Swiss and to the Japanese, and the inventor designed the Swiss one. What the record shows of the 214 reaching other brands.
+- [What appraisers check before they trust an Accutron](index.html#what-appraisers-check): Four traps in buying a vintage Accutron, what one is worth, and why there are so few fake movements.
+- [Keeping one running](index.html#keeping-one-running): The cell, the water resistance, the repair bench and the tools a 214 expects, with the safety notes kept in place.
+- [Where it loses](index.html#where-it-loses): A rate that moves with position, a wheel too fragile to touch, the wrong cells, and parts that are no longer made.
+- [What came after: the name, and the fork's return](index.html#what-came-after): Swatch answered the quartz crisis with a plastic watch of 51 parts, then sold millions of them. The Accutron name came back in 2020 on a steel watch. What a reissue can carry, and what it cannot, is the subject here. Then the Spaceview 314 of 2025, when the Accutron brand brought the tuning fork back.
+- [Made by the million: how Bulova built the Accutron](index.html#made-by-the-million): More than 400,000 calibre 214 movements by 1968, and a tuning-fork line past four million. What the numbers say about how it was made, and what the sources do not say.
+- [What a minute a month cost in 1960](index.html#price-of-a-minute-a-month): The Accutron was guaranteed to one minute a month. It was not a cheap watch when it launched, and the sources say something more interesting than the usual claim of accuracy for everyone at a low price.
+- [Where the Accutron stands](index.html#where-accutron-stands): The 214 on every axis this page examined, one line each, and what I think of mine after a month of reading.
+- [Support this site](index.html#support): No advertising and no sponsorship: what the money is for, how it is kept, and how to send a correction.
+- [The movements under everything else: workhorse calibres](index.html#workhorse-movements): Bulova cut its own hardest parts, which was rare. Most watches, then and now, run on movements bought from a specialist factory. That supply chain explains why the Accutron is hard to keep and almost everything else is easy.
+- [The tourbillon beside the Accutron](index.html#tourbillons): Chinese and Swiss tourbillons side by side: architecture, jewels, frequency, materials, certification on record and list price.
+- [Chinese and Swiss: two industries, and the question of value](index.html#chinese-and-swiss): China exports about 600 million watches a year and earns less by them than Switzerland earns from fewer than 15 million. The gap is not quality alone, and it is not only a Swiss story.
+- [Thirty-two houses, one rule](index.html#thirty-two-houses): Thirty-two makers from Vacheron Constantin to Swatch, each with the one design that broke a rule, the watches that carry it and its sources.
+- [Index by brand](index.html#brands): Every maker named on the cards, in alphabetical order, each linked to the card that holds it.
+- [A to Z of terms](index.html#glossary): Every term of the Basics, from accuracy to used price, each leading to the heading that defines it.
+- [Photographs and drawings](index.html#gallery): Real watches and the drawings that explain their mechanism, each with its source.
+- [Sources, and what each one allows](index.html#sources): Every page this article cites, and what each site states about reuse.
 
-## Sources
-- [Every page cited, by post](sources.html)
+## Files
+- [Sources and what each one allows](index.html#sources)
+- [Markdown copy of the whole article](md/index.md)
+- [Index by brand](index.html#brands)
+- [A to Z of terms](index.html#glossary)
+- [Basics for a newcomer](index.html#inside-a-watch)
+- [The line-up at a glance](index.html#at-a-glance)
+- [Support](index.html#support)

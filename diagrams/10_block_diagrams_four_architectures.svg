@@ -24,7 +24,7 @@
   <line x1="336" y1="118" x2="368" y2="118" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
   <rect x="372" y="88" width="212" height="60" rx="8" fill="#fff" stroke="#b8860b" stroke-width="1.8"/>
-  <text x="478" y="114" font-size="14.5" font-weight="700" fill="#222">Going Train</text>
+  <text x="478" y="114" font-size="14.5" font-weight="700" fill="#222">Wheel train</text>
   <text x="478" y="134" font-size="12.5" fill="#555">drives hands directly</text>
   <line x1="584" y1="118" x2="848" y2="118" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
@@ -53,7 +53,7 @@
 
   <rect x="556" y="242" width="144" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
   <text x="628" y="268" font-size="14.5" font-weight="700" fill="#222">Stepper Motor</text>
-  <text x="628" y="288" font-size="12.5" fill="#555">Lavet (discrete)</text>
+  <text x="628" y="288" font-size="12.5" fill="#555">one step at a time</text>
   <line x1="700" y1="272" x2="724" y2="272" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
   <rect x="728" y="242" width="112" height="60" rx="8" fill="#fff" stroke="#1d5b8c" stroke-width="1.8"/>
@@ -86,12 +86,12 @@
 
   <rect x="520" y="398" width="160" height="60" rx="8" fill="#fdf2f2" stroke="#8b1a1a" stroke-width="2"/>
   <text x="600" y="424" font-size="14.5" font-weight="700" fill="#8b1a1a">360 Hz Tuning Fork</text>
-  <text x="600" y="444" font-size="12" fill="#444">oscillator + actuator</text>
+  <text x="600" y="444" font-size="12" fill="#444">keeps time, pushes wheels</text>
   <line x1="680" y1="428" x2="700" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
   <rect x="704" y="398" width="118" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
   <text x="763" y="424" font-size="14" font-weight="700" fill="#222">Index Wheel</text>
-  <text x="763" y="444" font-size="12" fill="#555">300 teeth (jewel)</text>
+  <text x="763" y="444" font-size="12" fill="#555">300 fine teeth</text>
   <line x1="822" y1="428" x2="840" y2="428" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
   <rect x="844" y="398" width="84" height="60" rx="8" fill="#fff" stroke="#8b1a1a" stroke-width="1.8"/>
@@ -107,7 +107,7 @@
 
 <!-- ROW 4: SPRING DRIVE -->
 <text x="34" y="544" font-size="15.5" font-weight="700" fill="#1b6a48">SPRING DRIVE 9R</text>
-<text x="34" y="564" font-size="12.5" fill="#666">mainspring + EM brake</text>
+<text x="34" y="564" font-size="12.5" fill="#666">mainspring + a brake</text>
 <g text-anchor="middle">
   <rect x="200" y="518" width="136" height="60" rx="8" fill="#fff" stroke="#1b6a48" stroke-width="1.8"/>
   <text x="268" y="544" font-size="14.5" font-weight="700" fill="#222">Mainspring</text>
@@ -115,7 +115,7 @@
   <line x1="336" y1="548" x2="368" y2="548" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
   <rect x="372" y="518" width="212" height="60" rx="8" fill="#fff" stroke="#1b6a48" stroke-width="1.8"/>
-  <text x="478" y="544" font-size="14.5" font-weight="700" fill="#222">Going Train</text>
+  <text x="478" y="544" font-size="14.5" font-weight="700" fill="#222">Wheel train</text>
   <text x="478" y="564" font-size="12.5" fill="#555">continuous unidirectional spin</text>
   <line x1="584" y1="548" x2="848" y2="548" stroke="#555" stroke-width="2" marker-end="url(#a10G)"/>
 
@@ -128,5 +128,5 @@
   <text x="580" y="627" font-size="13" fill="#222"><tspan font-weight="700">Tri-Synchro Regulator:</tspan> Glide wheel (8 rev/s) generates power for 32,768 Hz quartz + IC → EM brake</text>
 </g>
 
-<text x="34" y="672" font-size="12" fill="#666">Original diagram — mechanism sources: Bulova Manual 214 &amp; 1969 FAQ; Bulova Manual 242; Grand Seiko Spring Drive (9R).</text>
+<text x="34" y="672" font-size="12" fill="#666">Drawing made for this page; its sources are listed under it.</text>
 </svg>

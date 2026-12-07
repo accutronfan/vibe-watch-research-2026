@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<defs>
+  <marker id="ar7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#555"/></marker>
+  <marker id="ar7R" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#8b1a1a"/></marker>
+  <marker id="ar7B" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#1d5b8c"/></marker>
+</defs>
+<rect width="1200" height="630" fill="#faf8f5"/>
+<text x="40" y="46" font-size="25" font-weight="700" fill="#7a1010">THE ONE-TRANSISTOR CIRCUIT OF THE 214: A BLOCK DIAGRAM</text>
+<text x="40" y="72" font-size="14" fill="#555">A block diagram of the feedback loop, not a wiring diagram. Two generations of circuit exist: the three-wire PNP and the two-wire NPN, never mixed.</text>
+
+<!-- Row 1: Power -> Transistor -> Drive Coils -> Magnet on Fork -->
+<g text-anchor="middle">
+  <rect x="40" y="120" width="190" height="92" rx="10" fill="#fbf3dc" stroke="#c29538" stroke-width="2"/>
+  <text x="135" y="154" font-size="16" font-weight="700" fill="#5e3e00">Cell, 1.35 V</text>
+  <text x="135" y="177" font-size="13" fill="#444">Power cell</text>
+  <text x="135" y="196" font-size="12" fill="#666">(OK range: 1.25 to 1.45 V)</text>
+  <line x1="230" y1="166" x2="274" y2="166" stroke="#555" stroke-width="2.2" marker-end="url(#ar7)"/>
+
+  <rect x="278" y="120" width="248" height="92" rx="10" fill="#fff" stroke="#8b1a1a" stroke-width="2.2"/>
+  <text x="402" y="148" font-size="16" font-weight="700" fill="#7a1010">One transistor, no IC</text>
+  <text x="402" y="171" font-size="12.5" fill="#333">Early (to the late 1960s): Ge PNP, 3 wires</text>
+  <text x="402" y="192" font-size="12.5" fill="#333">Later (late 1960s on): Si NPN, 2 wires</text>
+  <line x1="526" y1="166" x2="570" y2="166" stroke="#555" stroke-width="2.2" marker-end="url(#ar7)"/>
+
+  <rect x="574" y="120" width="244" height="92" rx="10" fill="#fff" stroke="#1d5b8c" stroke-width="2"/>
+  <text x="696" y="152" font-size="16" font-weight="700" fill="#1d5b8c">Two drive coils in series</text>
+  <text x="696" y="175" font-size="13" fill="#444">8,100 turns each · wire 0.015 mm</text>
+  <text x="696" y="195" font-size="12" fill="#666">Their pulses push both prongs</text>
+  <line x1="818" y1="166" x2="862" y2="166" stroke="#555" stroke-width="2.2" marker-end="url(#ar7)"/>
+
+  <rect x="866" y="120" width="294" height="92" rx="10" fill="#fdf2f2" stroke="#8b1a1a" stroke-width="2"/>
+  <text x="1013" y="152" font-size="16" font-weight="700" fill="#7a1010">Magnet on the end of a prong</text>
+  <text x="1013" y="175" font-size="13" fill="#444">Fork at 360 Hz</text>
+  <text x="1013" y="195" font-size="12" fill="#666">Its motion in the coil induces a signal</text>
+</g>
+
+<!-- Row 2: Phase-sensing coil -> Feedback directly into Transistor BASE (B) -->
+<line x1="1013" y1="212" x2="1013" y2="274" stroke="#1d5b8c" stroke-width="2.2" marker-end="url(#ar7B)"/>
+
+<g text-anchor="middle">
+  <rect x="866" y="278" width="294" height="86" rx="10" fill="#eef6fc" stroke="#1d5b8c" stroke-width="2"/>
+  <text x="1013" y="310" font-size="15.5" font-weight="700" fill="#1d5b8c">Feedback coil (phase sensor)</text>
+  <text x="1013" y="333" font-size="13" fill="#444">built into one of the drive coils</text>
+  <text x="1013" y="352" font-size="12" fill="#666">senses the swing of the fork</text>
+
+  <line x1="866" y1="321" x2="646" y2="321" stroke="#8b1a1a" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ar7R)"/>
+
+  <rect x="366" y="278" width="276" height="86" rx="10" fill="#fff" stroke="#8b1a1a" stroke-width="1.8" stroke-dasharray="6 3"/>
+  <text x="504" y="310" font-size="15.5" font-weight="700" fill="#7a1010">To the base (B) of the transistor</text>
+  <text x="504" y="333" font-size="13" fill="#444">The induced signal closes the loop</text>
+  <text x="504" y="352" font-size="12" fill="#666">(and keeps the fork swinging)</text>
+</g>
+
+<!-- Feedback vertical path straight up into bottom of Transistor (Base terminal) -->
+<path d="M 402 278 L 402 216" stroke="#8b1a1a" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#ar7R)"/>
+<text x="392" y="252" font-size="12.5" font-weight="700" fill="#8b1a1a" text-anchor="end">Base (B)</text>
+
+<!-- Reading guide box (generous padding — ZERO clipping!) -->
+<rect x="40" y="400" width="1120" height="172" rx="10" fill="#fff" stroke="#d8cfc2" stroke-width="1.5"/>
+<text x="64" y="432" font-size="16" font-weight="700" fill="#7a1010">HOW TO READ THIS DRAWING</text>
+<text x="64" y="462" font-size="13.8" fill="#222">• <tspan font-weight="700">A closed loop:</tspan> the fork's magnet induces a signal in the feedback coil, the signal reaches the base, the transistor drives the coils.</text>
+<text x="64" y="492" font-size="13.8" fill="#222">• <tspan font-weight="700">It limits itself:</tspan> too large a swing raises the feedback signal and the transistor drives less; too small a swing does the reverse. A cell of 1.55 V</text>
+<text x="76" y="514" font-size="13.8" fill="#222">can still make the fork swing far enough to catch two teeth at once, <tspan font-weight="700" fill="#8b1a1a">double indexing</tspan>; the watch then runs fast until it is re-phased.</text>
+<text x="64" y="544" font-size="13.8" fill="#222">• <tspan font-weight="700">One part oscillates, another counts:</tspan> the fork sets the rate; the index wheel, pushed by the fork, only turns the hands.</text>
+
+<text x="40" y="604" font-size="12.5" fill="#666">Drawing made for this page. Sources: Accutron Watch Page (technology, 214 and battery pages); Bulova service manual, p. 9 (cell voltage).</text>
+</svg>

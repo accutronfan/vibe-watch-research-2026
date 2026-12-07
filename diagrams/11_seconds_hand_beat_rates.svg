@@ -27,8 +27,8 @@
 <line x1="708" y1="185" x2="708" y2="209" stroke="#1f5f8b" stroke-width="2"/>
 <circle cx="720" cy="197" r="5.5" fill="#1f5f8b"/>
 <line x1="720" y1="185" x2="720" y2="209" stroke="#1f5f8b" stroke-width="2"/>
-<text x="740" y="194" font-size="13.5" fill="#1f5f8b" font-weight="700">2 consecutive steps/s (= 6°)</text>
-<text x="740" y="211" font-size="12" fill="#666666">high torque for heavy hands</text>
+<text x="740" y="194" font-size="13.5" fill="#1f5f8b" font-weight="700">2 consecutive steps/s (6° in all)</text>
+<text x="740" y="211" font-size="12" fill="#666666">looks like one step; more torque</text>
 
 <text x="32" y="264" font-size="14.5" fill="#222222" font-weight="700">Mechanical 28,800 vph</text>
 <line x1="250" y1="259" x2="720" y2="259" stroke="#d9d0c0" stroke-width="4"/>
@@ -79,5 +79,5 @@
 
 <rect x="32" y="482" width="916" height="32" rx="6" fill="#fff6ee" stroke="#d9d0c0" stroke-width="1.2"/>
 <text x="490" y="503" font-size="13.5" fill="#7a1010" text-anchor="middle" font-weight="700">Accutron 214 uses 360 micro-steps/s; Spring Drive glides with 0 steps. Sweep smoothness is visual, separate from accuracy.</text>
-<text x="32" y="530" font-size="12" fill="#666666">Original diagram — sources: Manual 242 (1 pulse/s); Grand Seiko 9F &amp; 9R; Wiki Balance wheel (8 bps); Caliber Corner 8101 (16 bps); FAQ 1969 (360 Hz).</text>
+<text x="32" y="530" font-size="12" fill="#666666">Drawing made for this page; its sources are listed under it.</text>
 </svg>
