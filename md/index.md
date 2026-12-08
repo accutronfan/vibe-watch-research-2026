@@ -2,7 +2,7 @@
 
 One month of reading about the Bulova Accutron 214, the 1960 watch whose tuning fork pushed the seconds hand 360 times a second, set beside every movement with a first, a record or a one-of-a-kind.
 
-Markdown copy of the one-page article. Links that begin with a # lead into that page. By accutronfan, updated 2026-12-07.
+Markdown copy of the one-page article. Links that begin with a # lead into that page. By accutronfan, updated 2026-12-08.
 
 ## Who is writing, and why
 
@@ -173,6 +173,46 @@ The 214 was sold on Bulova's own guarantee of a minute a month ([Bulova FAQ, 196
 A **chronometer** is a highly accurate timepiece. In Switzerland a timepiece that passes the tests of the Contrôle Officiel Suisse des Chronomètres (COSC) may be marked as a certified chronometer ([Wikipedia](https://en.wikipedia.org/wiki/Chronometer_watch)). COSC tests each uncased movement for fifteen days, in five positions, at three temperatures ([Wikipedia](https://en.wikipedia.org/wiki/COSC)).
 
 The limit for a mechanical movement is an average daily rate between −4 and +6 seconds (same page). The METAS Master Chronometer test described on the same page covers the assembled watch and includes resistance to a magnetic field of 15,000 gauss.
+
+## Geneva or Genève on the dial
+
+**Genève** is the French name of the city of Geneva ([Wikipedia](https://en.wikipedia.org/wiki/Geneva)). Some watches carry the name Geneva or Genève on the dial, and Wikipedia says a rule covers that print.
+
+To wear the name, a watch must be a Swiss watch, and one of two operations, putting the movement together or setting it into its case, must have taken place in the canton of Geneva, so that at least half of the total cost of production is spent there ([Wikipedia](https://en.wikipedia.org/wiki/Geneva_Seal)). The rule is governed by the Bureau de contrôle des Montres de Genève (same page). Wikipedia gives no date for it, and I have found no second source.
+
+The record puts the Swiss side of the 214 in Bienne, a city in the canton of Bern ([where it was made](../index.html#where-and-by-whom), [Wikipedia](https://en.wikipedia.org/wiki/Biel/Bienne)). In my reading, if that rule applied in the 1960s, a 214 could not carry the name, because neither Bienne nor New York lies in the canton of Geneva. No source I have found says whether any 214 left the factory with the name on its dial.
+
+A company name is a different matter. Universal Genève started in Le Locle in 1894 as Universal Watch, and in 1919 a co-founder moved it to Geneva, which, Wikipedia says, settled its standing as a Genève brand ([Wikipedia](https://en.wikipedia.org/wiki/Universal_Gen%C3%A8ve)). Whether the rule for the print reaches into a company name, I have not found a source that says.
+
+## Geneva Seal (Poinçon de Genève)
+
+Only mechanical watches qualify, says the seal's own site, and only if they were assembled, adjusted, cased up and inspected in the canton of Geneva ([Poinçon de Genève](https://poincondegeneve.ch/en/provenance)). A 214 moves its fork and wheels mechanically, on power from a cell ([how it works](../index.html#technology)), and the record puts its making in New York and in Bienne ([where it was made](../index.html#where-and-by-whom)).
+
+The **Geneva Seal**, or Poinçon de Genève, is a certification reserved for watch movements made in the city or canton of Geneva. It is concerned mainly with the finishing and decoration of the movement, and Wikipedia calls it a high accolade in the industry ([Wikipedia](https://en.wikipedia.org/wiki/Geneva_Seal)). The name is often translated as the Geneva hallmark, and Wikipedia says that translation is debated (same page).
+
+Its own site says why it was set up. By the late 19th century Geneva watchmaking was famed far beyond the canton, and some makers put the name Geneva on pieces made elsewhere to profit by that reputation. On 6 November 1886 the Grand Council of Geneva passed the law that established the Poinçon de Genève ([Poinçon de Genève, history](https://poincondegeneve.ch/en/history-poincon-de-geneve)). The site calls it the oldest watchmaking certification still in effect (same page).
+
+The rules have changed over time. Wikipedia prints the regulations dated 22 December 1993: twelve criteria for the parts of a movement, the punch on the main plate and one bridge, and precision testing as an option ([Wikipedia](https://en.wikipedia.org/wiki/Geneva_Seal)). They repealed the regulations of 5 April 1957 (same page), which by their date were the ones in force when the 214 came out.
+
+The seal's site describes the standard of today. A watch has to be assembled, adjusted, cased up and inspected within the canton, and its precision, water resistance, power reserve and functions are verified ([provenance](https://poincondegeneve.ch/en/provenance), [criteria](https://poincondegeneve.ch/en/criteria)).
+
+Wikipedia lists, without a date, the Geneva makers that regularly submit movements for it: Cartier, Chopard, Roger Dubuis, Vacheron Constantin, Louis Vuitton and Ateliers deMonaco ([Wikipedia](https://en.wikipedia.org/wiki/Geneva_Seal)). On its reference 5101, Patek Philippe used the Poinçon de Genève until 2009, and from about the summer of that year it used its own seal ([Quill & Pad](https://quillandpad.com/2021/12/24/patek-philippe-reference-5101-magnum-opus-with-concealed-ten-day-tourbillon/)). Patek's own page says that Philippe and Thierry Stern created that seal in 2009 ([Patek Philippe](https://www.patek.com/en/manufacture/a-story-of-independence/the-patek-philippe-seal)).
+
+## Côtes de Genève
+
+In a Spaceview the parts that do the work are on show through the dial ([design](../index.html#design)). Whether Bulova decorated the plates of a 214 with this pattern, the sources I found do not say.
+
+**Côtes de Genève**, or Geneva stripes, is the third use of the name, and it is a way of decorating a movement. Time and Tide puts Geneva striping among the best-known ways of decorating a movement and says it turns up in entry-level calibres of the Swatch Group as well as in the most avant-garde watches ([Time and Tide](https://timeandtidewatches.com/watch-finishing-techniques)). The stripes are made with a wooden cutting tool or with a lathe. Some claim they were made to trap dust, and many watchmakers take them as purely decorative (same page).
+
+Of the three Geneva names, only today's Seal checks how well a watch keeps time, by its own site ([criteria](https://poincondegeneve.ch/en/criteria)). The Accutron was sold on a limit instead: Bulova guaranteed that it would stay within a minute a month ([accuracy](../index.html#spec-sheet-numbers-accuracy-in-seconds-a-day-a-month-or-a-year)).
+
+## Swiss made
+
+**Swiss made** is a label with the force of law behind it. Swiss law treats a watch as Swiss made if its technical development took place in Switzerland, its movement is Swiss and cased up there, the maker inspects the finished watch there, and at least 60 percent of the manufacturing costs fall in the country ([Wikipedia](https://en.wikipedia.org/wiki/Swiss_made)). On some older watches the word Swiss appears alone on the dial (same page).
+
+That is the rule of today. The same page says the Federal Council chose the 60 percent minimum in 2016. It dates the ordinance on the use of the name to December 1971, the 23rd in one place and the 29th in another, and says that first ordinance mainly defined the Swiss movement, with a test of 50 percent on the value of its parts.
+
+For the 214 the record supports neither "Made in America" nor "Swiss made" as a sentence about the whole line: it was developed and made in New York and in Bienne ([where it was made](../index.html#where-and-by-whom)). One collector site sorts 214s into American and Swiss by the first character of the serial number, and Bulova has not confirmed that (same section).
 
 ## Power reserve
 
@@ -1673,7 +1713,7 @@ The table below sets Chinese and Swiss tourbillons side by side. Look at the sec
 | Jaeger-LeCoultre 978 · Switzerland | One-minute flying tourbillon; automatic; movement 6.5 mm thick; 271 components | 33 jewels · 28,800 vph (4 Hz) · 45 h | Movement materials: no reliable data found | Not stated in sources checked | $119,000 (blue enamel dial, listed in March 2024) | [Jaeger-LeCoultre](https://www.jaeger-lecoultre.com/us-en/watches/master-ultra-thin/master-ultra-thin-tourbillon-pink-gold-q1682410) · [Quill & Pad](https://quillandpad.com/2024/03/15/jaeger-lecoultre-blue-enamel-master-ultra-thin-tourbillon-very-close-to-being-the-perfect-tourbillon-watch/) |
 | Audemars Piguet 2968 (2022) · Switzerland | Flying tourbillon at 6 o'clock; automatic; movement 3.4 mm thick; 226 components | 33 jewels · 21,600 vph (3 Hz) · 50 h | Movement materials: no reliable data found; steel case | No reliable data found | CHF 157,500 before taxes | [Watches by SJX](https://watchesbysjx.com/2022/04/audemars-piguet-royal-oak-flying-tourbillon-extra-thin-rd3-26670st.html) |
 | Breguet 569 (ref. 7047, 2010) · Switzerland | One-minute tourbillon with fusée-and-chain transmission; hand-wound | 43 jewels · 18,000 vph (2.5 Hz) · 50 h | Titanium cage, bridges, and wheels; silicon overcoil hairspring; 950 platinum case | Not stated in source | €184,900 incl. VAT | [Monochrome Watches](https://monochrome-watches.com/breguet-tradition-tourbillon-fusee-7047-review-price/) |
-| Patek Philippe 28-20 REC (ref. 5101, 2003–2013) · Switzerland | One-minute tourbillon; 0.3 g cage of 72 components; two barrels in series; hand-wound | 29 jewels, 6 set in gold chatons · 21,600 vph (3 Hz) · 240 h (10 days) | Free-sprung Gyromax balance; 18K gold dial; 950 platinum case | COSC and Poinçon de Genève | Auction estimate $80,000–$160,000 (Sotheby's, not a hammer price) | [GPHG](https://www.gphg.org/en/watches/ref-5101-p-10-days-tourbillon) · [Quill & Pad](https://quillandpad.com/2021/12/24/patek-philippe-reference-5101-magnum-opus-with-concealed-ten-day-tourbillon/) · [Sotheby's](https://www.sothebys.com/en/buy/auction/2026/important-watches-2/reference-5101p-010-a-platinum-tourbillon) |
+| Patek Philippe 28-20 REC (ref. 5101, 2003–2013) · Switzerland | One-minute tourbillon; 0.3 g cage of 72 components; two barrels in series; hand-wound | 29 jewels, 6 set in gold chatons · 21,600 vph (3 Hz) · 240 h (10 days) | Free-sprung Gyromax balance; 18K gold dial; 950 platinum case | COSC chronometer; Poinçon de Genève before 2009, the Patek Philippe Seal from about the summer of 2009 ([what the Geneva Seal is](../index.html#spec-sheet-numbers-geneva-seal-poincon-de-geneve)) | Auction estimate $80,000–$160,000 (Sotheby's, not a hammer price) | [GPHG](https://www.gphg.org/en/watches/ref-5101-p-10-days-tourbillon) · [Quill & Pad](https://quillandpad.com/2021/12/24/patek-philippe-reference-5101-magnum-opus-with-concealed-ten-day-tourbillon/) · [Sotheby's](https://www.sothebys.com/en/buy/auction/2026/important-watches-2/reference-5101p-010-a-platinum-tourbillon) |
 | Greubel Forsey Double Tourbillon 30° (2004) · Switzerland | Cage inclined at 30° rotating once per minute, inside a second cage rotating once every four minutes; 144 pieces in the original run | Jewels: no reliable data found · 21,600 vph (3 Hz) · 72 h (original run) | Movement materials: no reliable data found | A Double Tourbillon Technique won the 2011 International Chronometry Competition | No reliable data found | [Greubel Forsey](https://greubelforsey.com/en/history/double-tourbillon-30) · [Wikipedia — Tourbillon](https://en.wikipedia.org/wiki/Tourbillon) |
 | TAG Heuer Carrera Plasma (Heuer 02T, 2022) · Switzerland | Tourbillon with chronograph; automatic | 33 jewels · 28,800 vph (4 Hz) · 65 h | Carbon-composite hairspring; lab-grown diamond case, crown, and dial; hand-finished | COSC | CHF 350,000 (indicative price) | [Time and Watches](https://www.timeandwatches.com/2022/03/tag-heuer-carrera-plasma.html) |
 
@@ -1883,23 +1923,23 @@ Each term leads to the heading that defines it. A term of several words is filed
 
 - **A**: [Accuracy](../index.html#spec-sheet-numbers-accuracy-in-seconds-a-day-a-month-or-a-year) · [Adjusted to positions](../index.html#spec-sheet-numbers-adjusted-to-positions) · [Amplitude](../index.html#spec-sheet-numbers-amplitude-and-isochronism) · [Annual calendar](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Auction price](../index.html#spec-sheet-numbers-launch-price-auction-price-list-price-and-used-price) · [Automatic](../index.html#inside-a-watch-automatic-and-the-rotor)
 - **B**: [Balance](../index.html#inside-a-watch-balance-and-hairspring) · [Beats](../index.html#spec-sheet-numbers-beats-and-frequency) · [Bezel](../index.html#the-outside-bezel-and-tachymeter) · [Box](../index.html#words-in-a-listing-box-and-papers) · [Bracelets](../index.html#the-outside-straps-and-bracelets)
-- **C**: [Calibre](../index.html#inside-a-watch-movement-and-calibre) · [Case metals](../index.html#the-outside-case-metals) · [Case size](../index.html#the-outside-case-size-and-lug-to-lug) · [Cell](../index.html#inside-a-watch-cell) · [Chronograph](../index.html#besides-telling-time-chronograph-and-flyback) · [Chronometer](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Complication](../index.html#besides-telling-time-complication) · [COSC](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Crown](../index.html#the-outside-crown) · [Crystal](../index.html#the-outside-crystal)
+- **C**: [Calibre](../index.html#inside-a-watch-movement-and-calibre) · [Case metals](../index.html#the-outside-case-metals) · [Case size](../index.html#the-outside-case-size-and-lug-to-lug) · [Cell](../index.html#inside-a-watch-cell) · [Chronograph](../index.html#besides-telling-time-chronograph-and-flyback) · [Chronometer](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Complication](../index.html#besides-telling-time-complication) · [COSC](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Côtes de Genève](../index.html#spec-sheet-numbers-cotes-de-geneve) · [Crown](../index.html#the-outside-crown) · [Crystal](../index.html#the-outside-crystal)
 - **D**: [Date](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Date code](../index.html#words-in-a-listing-date-code) · [Day](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Dial](../index.html#the-outside-dial-hands-open-heart-and-skeleton) · [Diver's watch](../index.html#kinds-of-watch-diver-s-watch) · [Dress watch](../index.html#kinds-of-watch-dress-watch) · [DRIE](../index.html#spec-sheet-numbers-silicon-and-drie)
-- **E**: [Ébauche](../index.html#words-in-a-listing-bauche-in-house-and-manufacture) · [Escapement](../index.html#inside-a-watch-escapement)
+- **E**: [Ébauche](../index.html#words-in-a-listing-ebauche-in-house-and-manufacture) · [Escapement](../index.html#inside-a-watch-escapement)
 - **F**: [Fake](../index.html#words-in-a-listing-homage-mod-and-fake) · [Field watch](../index.html#kinds-of-watch-field-watch) · [Flyback](../index.html#besides-telling-time-chronograph-and-flyback) · [Franken](../index.html#words-in-a-listing-franken) · [Frequency](../index.html#spec-sheet-numbers-beats-and-frequency) · [Fusee](../index.html#besides-telling-time-remontoire-and-fusee)
-- **G**: [Gauss](../index.html#spec-sheet-numbers-magnetic-resistance-and-the-gauss) · [Gear train](../index.html#inside-a-watch-gear-train) · [GMT](../index.html#besides-telling-time-gmt-and-a-second-time-zone)
+- **G**: [Gauss](../index.html#spec-sheet-numbers-magnetic-resistance-and-the-gauss) · [Gear train](../index.html#inside-a-watch-gear-train) · [Geneva or Genève on the dial](../index.html#spec-sheet-numbers-geneva-or-geneve-on-the-dial) · [Geneva Seal (Poinçon de Genève)](../index.html#spec-sheet-numbers-geneva-seal-poincon-de-geneve) · [GMT](../index.html#besides-telling-time-gmt-and-a-second-time-zone)
 - **H**: [Hacking](../index.html#spec-sheet-numbers-hacking) · [Hairspring](../index.html#inside-a-watch-balance-and-hairspring) · [Hands](../index.html#the-outside-dial-hands-open-heart-and-skeleton) · [Hand-winding](../index.html#inside-a-watch-mainspring-and-hand-winding) · [Homage](../index.html#words-in-a-listing-homage-mod-and-fake)
-- **I**: [Index wheel](../index.html#inside-a-watch-tuning-fork-and-index-wheel) · [In-house](../index.html#words-in-a-listing-bauche-in-house-and-manufacture) · [Isochronism](../index.html#spec-sheet-numbers-amplitude-and-isochronism)
+- **I**: [Index wheel](../index.html#inside-a-watch-tuning-fork-and-index-wheel) · [In-house](../index.html#words-in-a-listing-ebauche-in-house-and-manufacture) · [Isochronism](../index.html#spec-sheet-numbers-amplitude-and-isochronism)
 - **J**: [Jewels](../index.html#spec-sheet-numbers-jewels-and-whether-more-is-better)
 - **K**: [Kinds by movement](../index.html#kinds-of-watch-kinds-by-movement)
 - **L**: [Launch price](../index.html#spec-sheet-numbers-launch-price-auction-price-list-price-and-used-price) · [List price](../index.html#spec-sheet-numbers-launch-price-auction-price-list-price-and-used-price) · [Lug to lug](../index.html#the-outside-case-size-and-lug-to-lug) · [Luminous paint](../index.html#the-outside-luminous-paint)
-- **M**: [Magnetic resistance](../index.html#spec-sheet-numbers-magnetic-resistance-and-the-gauss) · [Mainspring](../index.html#inside-a-watch-mainspring-and-hand-winding) · [Manufacture](../index.html#words-in-a-listing-bauche-in-house-and-manufacture) · [METAS](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Mod](../index.html#words-in-a-listing-homage-mod-and-fake) · [Moon phase](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Movement](../index.html#inside-a-watch-movement-and-calibre)
+- **M**: [Magnetic resistance](../index.html#spec-sheet-numbers-magnetic-resistance-and-the-gauss) · [Mainspring](../index.html#inside-a-watch-mainspring-and-hand-winding) · [Manufacture](../index.html#words-in-a-listing-ebauche-in-house-and-manufacture) · [METAS](../index.html#spec-sheet-numbers-chronometer-cosc-and-metas) · [Mod](../index.html#words-in-a-listing-homage-mod-and-fake) · [Moon phase](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Movement](../index.html#inside-a-watch-movement-and-calibre)
 - **N**: [NOS (new old stock)](../index.html#words-in-a-listing-nos-new-old-stock)
 - **O**: [Open heart](../index.html#the-outside-dial-hands-open-heart-and-skeleton)
 - **P**: [Papers](../index.html#words-in-a-listing-box-and-papers) · [Parts count](../index.html#spec-sheet-numbers-parts-count-and-whether-more-is-better) · [Perpetual calendar](../index.html#besides-telling-time-date-day-annual-calendar-perpetual-calendar-and-moon-phase) · [Polished](../index.html#words-in-a-listing-polished-and-redialed) · [Power reserve](../index.html#spec-sheet-numbers-power-reserve)
 - **Q**: [Quartz crystal](../index.html#inside-a-watch-quartz-crystal-and-stepping-motor)
 - **R**: [Redialed](../index.html#words-in-a-listing-polished-and-redialed) · [Reissue](../index.html#words-in-a-listing-reissue) · [Remontoire](../index.html#besides-telling-time-remontoire-and-fusee) · [Rotor](../index.html#inside-a-watch-automatic-and-the-rotor)
-- **S**: [Second time zone](../index.html#besides-telling-time-gmt-and-a-second-time-zone) · [Serviced](../index.html#words-in-a-listing-serviced) · [Shock protection](../index.html#spec-sheet-numbers-shock-protection) · [Silicon](../index.html#spec-sheet-numbers-silicon-and-drie) · [Skeleton](../index.html#the-outside-dial-hands-open-heart-and-skeleton) · [Spaceview conversion](../index.html#words-in-a-listing-spaceview-conversion) · [Stepping motor](../index.html#inside-a-watch-quartz-crystal-and-stepping-motor) · [Straps](../index.html#the-outside-straps-and-bracelets)
+- **S**: [Second time zone](../index.html#besides-telling-time-gmt-and-a-second-time-zone) · [Serviced](../index.html#words-in-a-listing-serviced) · [Shock protection](../index.html#spec-sheet-numbers-shock-protection) · [Silicon](../index.html#spec-sheet-numbers-silicon-and-drie) · [Skeleton](../index.html#the-outside-dial-hands-open-heart-and-skeleton) · [Spaceview conversion](../index.html#words-in-a-listing-spaceview-conversion) · [Stepping motor](../index.html#inside-a-watch-quartz-crystal-and-stepping-motor) · [Straps](../index.html#the-outside-straps-and-bracelets) · [Swiss made](../index.html#spec-sheet-numbers-swiss-made)
 - **T**: [Tachymeter](../index.html#the-outside-bezel-and-tachymeter) · [Tourbillon](../index.html#besides-telling-time-tourbillon) · [Transistor](../index.html#inside-a-watch-transistor) · [Tuning fork](../index.html#inside-a-watch-tuning-fork-and-index-wheel)
 - **U**: [Used price](../index.html#spec-sheet-numbers-launch-price-auction-price-list-price-and-used-price)
 - **W**: [Water resistance](../index.html#the-outside-water-resistance)
@@ -2024,6 +2064,17 @@ Every page this article cites, in the order in which it is first used. Open the 
 - [Wikipedia](https://en.wikipedia.org/wiki/Isochronism) (en.wikipedia.org)
 - [Wikipedia](https://en.wikipedia.org/wiki/Chronometer_watch) (en.wikipedia.org)
 - [Wikipedia](https://en.wikipedia.org/wiki/COSC) (en.wikipedia.org)
+- [Wikipedia](https://en.wikipedia.org/wiki/Geneva) (en.wikipedia.org)
+- [Wikipedia](https://en.wikipedia.org/wiki/Geneva_Seal) (en.wikipedia.org)
+- [Wikipedia](https://en.wikipedia.org/wiki/Biel/Bienne) (en.wikipedia.org)
+- [Wikipedia](https://en.wikipedia.org/wiki/Universal_Gen%C3%A8ve) (en.wikipedia.org)
+- [Poinçon de Genève](https://poincondegeneve.ch/en/provenance) (poincondegeneve.ch)
+- [Poinçon de Genève, history](https://poincondegeneve.ch/en/history-poincon-de-geneve) (poincondegeneve.ch)
+- [criteria](https://poincondegeneve.ch/en/criteria) (poincondegeneve.ch)
+- [Quill & Pad](https://quillandpad.com/2021/12/24/patek-philippe-reference-5101-magnum-opus-with-concealed-ten-day-tourbillon/) (quillandpad.com)
+- [Patek Philippe](https://www.patek.com/en/manufacture/a-story-of-independence/the-patek-philippe-seal) (www.patek.com)
+- [Time and Tide](https://timeandtidewatches.com/watch-finishing-techniques) (timeandtidewatches.com)
+- [Wikipedia](https://en.wikipedia.org/wiki/Swiss_made) (en.wikipedia.org)
 - [Wikipedia](https://en.wikipedia.org/wiki/Jewel_bearing) (en.wikipedia.org)
 - [Wikipedia](https://en.wikipedia.org/wiki/Watch_complication) (en.wikipedia.org)
 - [Wikipedia](https://en.wikipedia.org/wiki/Electric_watch) (en.wikipedia.org)
@@ -2493,7 +2544,6 @@ Every page this article cites, in the order in which it is first used. Open the 
 - [Watches by SJX](https://watchesbysjx.com/2022/04/audemars-piguet-royal-oak-flying-tourbillon-extra-thin-rd3-26670st.html) (watchesbysjx.com)
 - [Monochrome Watches](https://monochrome-watches.com/breguet-tradition-tourbillon-fusee-7047-review-price/) (monochrome-watches.com)
 - [GPHG](https://www.gphg.org/en/watches/ref-5101-p-10-days-tourbillon) (www.gphg.org)
-- [Quill & Pad](https://quillandpad.com/2021/12/24/patek-philippe-reference-5101-magnum-opus-with-concealed-ten-day-tourbillon/) (quillandpad.com)
 - [Sotheby's](https://www.sothebys.com/en/buy/auction/2026/important-watches-2/reference-5101p-010-a-platinum-tourbillon) (www.sothebys.com)
 - [Time and Watches](https://www.timeandwatches.com/2022/03/tag-heuer-carrera-plasma.html) (www.timeandwatches.com)
 ### Chinese and Swiss: two industries, and the question of value
@@ -2505,7 +2555,6 @@ Every page this article cites, in the order in which it is first used. Open the 
 
 - [Monochrome](https://monochrome-watches.com/2026-vacheron-constantin-historiques-american-1921-new-grained-dials-introducing-price/) (monochrome-watches.com)
 - [Hodinkee](https://www.hodinkee.com/articles/the-vacheron-constantin-historiques-ultra-fine-1955) (www.hodinkee.com)
-- [poincondegeneve.ch](https://poincondegeneve.ch/en/criteria) (poincondegeneve.ch)
 - [Monochrome](https://monochrome-watches.com/jaeger-lecoultre-reverso-classic-monoface-small-seconds-in-a-new-mid-size-gold-case-q3862520-introducing-price/) (monochrome-watches.com)
 - [patents.google.com](https://patents.google.com/patent/GB280536A/en) (patents.google.com)
 - [Hodinkee](https://www.hodinkee.com/articles/charles-vermot-the-man-who-saved-the-el-primero-and-possibly-zenith) (www.hodinkee.com)
@@ -2518,7 +2567,6 @@ Every page this article cites, in the order in which it is first used. Open the 
 - [patents.google.com](https://patents.google.com/patent/EP0018796B1/en) (patents.google.com)
 - [patents.google.com](https://patents.google.com/patent/EP1045297A1/en) (patents.google.com)
 - [Bulova](https://www.bulova.com/) (www.bulova.com)
-- [Patek Philippe](https://www.patek.com/en/manufacture/a-story-of-independence/the-patek-philippe-seal) (www.patek.com)
 - [Patek Philippe](https://www.patek.com/en/museum/the-patek-philippe-museum) (www.patek.com)
 - [Wikipedia](https://en.wikipedia.org/wiki/Breitling_SA) (en.wikipedia.org)
 - [Breitling](https://www.breitling.com/us-en/collections) (www.breitling.com)
